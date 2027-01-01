@@ -1,4 +1,3 @@
-package apple.java;// remove the package 
 import java.util.*;
 import java.io.*;
 import java.net.*;
